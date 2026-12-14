@@ -1,9 +1,6 @@
 {
-  "name": "GlowCursor Demo",
-  "short_name": "GlowCursor",
-  "description": "Interactive WebGL2 fluid glow cursor effect.",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#07090f",
-  "theme_color": "#5f8bff"
+  "manifest_version": 3,
+  "name": "Transitions",
+  "version": "1.0.0",
+  "description": "Transitions Chrome Extension"
 }
