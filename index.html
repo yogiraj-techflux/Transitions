@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowCursor Demo</title>
+  <link rel="stylesheet" href="glow-cursor.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="glow-container" class="demo-container">
+    <div class="glow-cursor__content">
+      <div class="hero">
+        <h1>GlowCursor</h1>
+        <p>Move your cursor around and click to release a burst of light.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="glow-cursor.js"></script>
+  <script>
+    const container = document.getElementById('glow-container');
+    const glowCursor = createGlowCursor(container, {
+      color: '#5f8bff',
+      intensity: 1.3,
+      trailWidth: 3,
+      linger: 1.4,
+      glow: 1.2,
+      clickBurst: true,
+      theme: 'dark'
+    });
+  </script>
+</body>
+</html>
